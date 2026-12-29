@@ -1,4 +1,4 @@
-# .NET Developer Roadmap 2026.
+# .NET Developer Roadmap 2027.
 
 This is a step-by-step guide to becoming a .NET Engineer, featuring over 260 distinct tools, libraries, blogs, books, videos, frameworks, and concepts. 
 
@@ -48,7 +48,7 @@ Download [PDF version](NET%20Developer%20Roadmap%20Minimal.pdf).
     - [.NET Framework](#net-framework)
     - [.NET Core](#net-core)
     - [The One .NET - .NET 5](#the-one-net---net-5)
-    - [The current - .NET 10](#the-current---net-10)
+    - [The current LTS - .NET 10](#the-current-lts---net-10)
   - [.NET Standard](#net-standard)
 - [Learning resources](#learning-resources)
   - [1. C#](#1-c)
@@ -106,21 +106,21 @@ You can use it for both desktop and web development, but it is limited to Window
 
 [.NET 5](https://dotnet.microsoft.com/en-us/download/dotnet/5.0) was released in November 2020 with the goal of unifying development for desktop, Web, cloud, mobile, gaming, IoT, and AI applications. The earlier setup goal was to produce a single .NET runtime and framework, cross-platform, integrating the best features of .NET Core, .NET Framework, Xamarin, and Mono. However, due to the global health pandemic, the unification was postponed to .NET 6. .NET 5 is a shared code base for .NET Core, Mono, Xamarin, and future .NET implementations. Also, target framework names (TFMs), which express which version of .NET targeting, are updated, so we now have net5.0. This is for code that runs everywhere. It combines and replaces the netcoreapp and netstandard names and net5.0-windows that represent OS-specific flavors of .NET 5 that include net5.0 plus OS-specific bindings.
 
-### The current - .NET 10
+### The current LTS - .NET 10
 
-[.NET 10](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview) is the latest runtime in the .NET Ecosystem. It was released in November 2025, and it unifies development for desktop, Web, cloud, mobile, gaming, IoT, and AI applications. .NET 10 consists of an App Host (dotnet.exe) that runs CLR and Library. It has a Common language runtime (CoreCLR) and the .NET 10 Class Library. It also includes ASP.NET Core 10 and EF Core 10. .NET 10 brings runtime improvements (JIT inlining, devirtualization, stack allocations, AVX10.2, NativeAOT enhancements), new library APIs, and expanded post-quantum cryptography support.
+[.NET 10](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview) is the latest LTS runtime in the .NET Ecosystem. It was released in November 2025, and it unifies development for desktop, Web, cloud, mobile, gaming, IoT, and AI applications. .NET 10 consists of an App Host (dotnet.exe) that runs CLR and Library. It has a Common language runtime (CoreCLR) and the .NET 10 Class Library. It also includes ASP.NET Core 10 and EF Core 10. .NET 10 brings runtime improvements (JIT inlining, devirtualization, stack allocations, AVX10.2, NativeAOT enhancements), new library APIs, and expanded post-quantum cryptography support.
 
 .NET 10 is a **Long Term Support (LTS)** release, supported for three years (until November 2028).
 
 .NET 9 was a **Standard Term Support (STS)** release, supported for two years after the initial release (until November 2026). STS releases are supported for 24 months; LTS releases for a minimum of three years. Releases alternate between LTS and STS.
 
-**What's next:** [.NET 11](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/overview) is in preview and ships in November 2026 as an STS release, together with [C# 15](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15) and [EF Core 11](https://learn.microsoft.com/en-us/ef/core/what-is-new/ef-core-11.0/whatsnew). Headline changes are runtime-native async, Zstandard compression in ASP.NET Core, vector search in EF Core, and union types in C#.
+**The latest version:** [.NET 11](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-11/overview) was released in November 2026 as an STS release, together with [C# 15](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15) and [EF Core 11](https://learn.microsoft.com/en-us/ef/core/what-is-new/ef-core-11.0/whatsnew). Headline changes are runtime-native async, Zstandard compression in ASP.NET Core, experimental vector-search APIs in EF Core, and union types in C#.
 
 ![C#/NET Timeline](CSharp-NET_Timeline.png)
 
 ## .NET Standard
 
-Different runtimes use different class libraries, e.g., .NET Framework uses .NET Framework class library, while .NET Core contains its class library, as well as Xamarin with its class library. In this way, it's hard to share code between different runtimes, as they use different APIs. Microsoft's solution is the **.NET Standard library**, released in 2016. It represents a set of (formal) specifications that say which APIs you can use and all runtimes implement it. It is the evolution of Portable Class Libraries (PCL). Specific runtimes implement specific versions of .NET Standard (implementing specific APIs). E.g., .NET Framework 4.8.1 implements .NET Standard 2.0, and .NET 10 implements .NET Standard 2.1 ([link](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-1-0#net-implementation-support)). .NET Standard 2.1 is the final version; for code targeting modern .NET only, target the `net10.0` TFM directly instead.
+Different runtimes use different class libraries, e.g., .NET Framework uses .NET Framework class library, while .NET Core contains its class library, as well as Xamarin with its class library. In this way, it's hard to share code between different runtimes, as they use different APIs. Microsoft's solution is the **.NET Standard library**, released in 2016. It represents a set of (formal) specifications that say which APIs you can use and all runtimes implement it. It is the evolution of Portable Class Libraries (PCL). Specific runtimes implement specific versions of .NET Standard (implementing specific APIs). E.g., .NET Framework 4.8.1 implements .NET Standard 2.0, and .NET 10 implements .NET Standard 2.1 ([link](https://learn.microsoft.com/en-us/dotnet/standard/net-standard?tabs=net-standard-1-0#net-implementation-support)). .NET Standard 2.1 is the final version; for code targeting modern .NET only, target the `net11.0` TFM directly instead, or `net10.0` for LTS.
 
 To learn more about the .NET Ecosystem, check [this blog post](https://milan.milanovic.org/post/a-brief-walk-through-net-ecosystem/).
 
@@ -134,7 +134,7 @@ To learn more about the .NET Ecosystem, check [this blog post](https://milan.mil
 
 C# is a programming language developed by Microsoft. It's a language for building anything from desktop applications and games (using Unity) to cloud-based solutions and web services. With **strong support for object-oriented programming** and a rich library, it's designed to be easy and efficient. 
 
-The latest version is **[C# 14](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14)**, released in November 2025 with .NET 10. Notable recent additions include [extension members](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14#extension-members), the [`field` keyword](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14#the-field-keyword), [null-conditional assignment](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14#null-conditional-assignment), first-class `Span<T>` conversions, and `partial` constructors/events. [C# 15](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15) is in preview and ships with .NET 11 in November 2026, bringing union types, closed hierarchies, extension indexers, and labeled `break`/`continue`.
+**[C# 14](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14)** was released in November 2025 with .NET 10. Notable recent additions include [extension members](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14#extension-members), the [`field` keyword](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14#the-field-keyword), [null-conditional assignment](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14#null-conditional-assignment), first-class `Span<T>` conversions, and `partial` constructors/events. The latest version is [C# 15](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15) and it was released with .NET 11 in November 2026. It brings union types, closed hierarchies, extension indexers, and labeled `break`/`continue`.
 
 Check the full C# timeline:
 
