@@ -36,7 +36,7 @@ Download [PDF version](NET%20Roadmap.pdf).
 
 Below you can find a bare minimum version every junior .NET developer needs to know, with learning materials included and clickable in the PDF version.
 
-![Roadmap](.NET%20Developer%20Roadmap%202026.%20Minimal.png)
+![Roadmap](.NET%20Developer%20Roadmap%202027.%20Minimal.png)
 
 Download [PDF version](NET%20Developer%20Roadmap%20Minimal.pdf).
 
@@ -271,7 +271,7 @@ Note that **Minimal APIs** are now preferred for lightweight APIs, instead of co
 - [ASP.NET MVC](https://dotnet.microsoft.com/en-us/apps/aspnet/mvc)
 - [ASP.NET Core Fundamentals by Scott Allen](https://www.pluralsight.com/courses/aspnet-core-fundamentals) course
 - [Routing](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/routing)
-- [Middlewares](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware)
+- [Middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware)
 - [Health Checks](https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks)
 - [Rate Limiting](https://learn.microsoft.com/en-us/aspnet/core/performance/rate-limit)
 - APIs
@@ -507,7 +507,7 @@ Here you need to know:
      - [Selenium](https://www.selenium.dev/)
      - [Cypress](https://www.cypress.io/)
 - Performance Testing
-     - [K6](https://github.com/grafana/k6)
+     - [k6](https://github.com/grafana/k6)
      - [JMeter](https://github.com/apache/jmeter)
      - [BenchmarkDotNet](https://benchmarkdotnet.org/)
 - Load Testing
@@ -716,7 +716,7 @@ For a .NET developer, key areas to understand include:
 - AI-powered applications – using LLMs, chatbots, and intelligent search
 - Retrieval-Augmented Generation (RAG) – embeddings, vector search, and grounding LLMs on your data
 - Agents & tool calling – function/tool calling, orchestration, and the Model Context Protocol (MCP)
-- Cloud AI Services – leveraging Azure AI Foundry and OpenAI APIs
+- Cloud AI Services – leveraging Microsoft Foundry and OpenAI APIs
 
 **Resources**:
 
@@ -730,12 +730,12 @@ For a .NET developer, key areas to understand include:
   - [ML.NET](https://dotnet.microsoft.com/en-us/apps/machinelearning-ai/ml-dotnet) – Classic ML (classification, regression, recommendation) in .NET.
   - [ONNX Runtime](https://onnxruntime.ai/) – Run pretrained models locally for inference.
   - [OllamaSharp](https://github.com/awaescher/OllamaSharp) – Run and consume local LLMs via Ollama.
-  - [Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/) – Run Azure AI Foundry models on-device.
+  - [Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/) – Run Microsoft Foundry models on-device.
 - Vector stores
   - [pgvector](https://github.com/pgvector/pgvector), [Qdrant](https://qdrant.tech/), [Azure AI Search](https://learn.microsoft.com/en-us/azure/search/)
 - Provider SDKs
   - [OpenAI .NET SDK](https://github.com/openai/openai-dotnet) – Official `OpenAI` NuGet package.
-  - [Azure AI Foundry](https://learn.microsoft.com/en-us/azure/ai-foundry/) – Azure's unified platform for models, agents, and AI services.
+  - [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/) – Azure's unified platform for models, agents, and AI services.
 - AI Tools:
   - Chat-based
     - [ChatGPT](https://openai.com/chatgpt)
